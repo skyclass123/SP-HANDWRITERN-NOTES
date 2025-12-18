@@ -1,0 +1,8 @@
+{
+  "name": "HandNote AI",
+  "description": "A real-time AI classroom note-taker that converts speech into structured, handwritten-style notes.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
